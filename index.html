@@ -845,17 +845,37 @@
   ];
 
   const DRINK_PHOTOS = {
-    'mojito':'https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=1100&q=85',
-    'margarita':'https://images.unsplash.com/photo-1551538827-9c037cb4f32a?auto=format&fit=crop&w=1100&q=85',
-    'espresso-martini':'https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1100&q=85',
-    'pina-colada':'https://images.unsplash.com/photo-1536935338788846bb9981813?auto=format&fit=crop&w=1100&q=85',
-    'sex-on-the-beach':'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1100&q=85',
-    'default':'https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1100&q=85'
+    'gin-tonic':'https://www.drinkdirect.ch/media/image/e6/64/91/38dfa17bda675240f98230cb01f41a5e58db0293-ChatGPT-Image-21-Apr-2026-14-52-23.png',
+    'negroni':'https://gallonhousegin.com/assets/images/cocktails/negroni.jpg',
+    'tom-collins':'https://www.gettyimages.com/',
+    'gimlet':'https://www.boozy.co.uk/cdn/shop/articles/gimlet-recipe-classic-gin-and-lime-cocktail-easy-home-serve-4872383.jpg?v=1774195199',
+    'vodka-martini':'https://cdn.listelist.com/wp-content/uploads/2021/08/vodka-martini-recipe-720x540-1.jpg',
+    'moscow-mule':'https://media.dodostatic.com/image/r%3A520x520/11efa2f8e102d890bc7dc04befd0bdfc.jpg',
+    'cosmopolitan':'https://www.boozy.co.uk/cdn/shop/articles/cosmopolitan-recipe-classic-pink-cocktail-easy-home-serve-4443317.png?v=1774195124',
+    'sex-on-the-beach':'https://cdn.twistandtoast.com/uploads/2024/06/the-sex-on-the-beach-tt_sex_on_the_beach_cocktail_feature_4.jpeg',
+    'purple-rain':'https://s3.us-east-2.amazonaws.com/pfimg1/012/50/09/5009ffcb25eb01cc6a9eb8906ee344a0_1280m.jpg',
+    'mojito':'https://static.wixstatic.com/media/d94c66_2699bded2d2a45908eaf41bf411726c0~mv2.jpeg/v1/fill/w_750%2Ch_1000%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/d94c66_2699bded2d2a45908eaf41bf411726c0~mv2.jpeg',
+    'daiquiri':'https://tasteiio.se/images/recipes/daiquiri-iba.webp',
+    'dark-n-stormy':'https://ywkmnqypyrwytxxflvnz.supabase.co/storage/v1/object/public/cocktail-images/dark-and-stormy-1778293174954.jpg',
+    'old-fashioned':'https://galeriatrunkow.pl/images/upload/16x9/old-fashioned-83184.jpg_16x9.jpg',
+    'whiskey-sour':'https://assets.happyplates.com/media/6990/happy-plates-rezept-whiskey-sour-ein-zeitloser-klassiker-.jpg?twic=v1%2Fquality%3D80%2Ffocus%3D50px50p%2Fcover%3D2%3A3%2Fresize%3D1920',
+    'manhattan':'https://www.acouplecooks.com/wp-content/uploads/2020/03/Manhattan-Cocktail-080.jpg',
+    'margarita':'https://drinfy.com.br/drinks/margarita.jpg',
+    'paloma':'https://spritlistan.blob.core.windows.net/spritlistan/vinlinstan/Paloma_Cocktail_1080x1080px.png',
+    'espresso-martini':'https://silvertonvodka.com/assets/images/cocktails/espresso-martini.jpg',
+    'aperol-spritz':'https://solysombra-lounge.fr/assets/img/food/cocktail-spritz.png',
+    'virgin-mojito':'https://www.cocktails-road.com/images/recipe/2024/07/kid-friendly-virgin-mojito.jpg',
+    'shirley-temple':'https://www.finedininglovers.com/sites/default/files/styles/1_1_768x768/public/2026-01/shirley-temple-cocktail.jpg.webp?h=a6aa1fcb&itok=LqIhYgMA',
+    'rum-punch-jar':'https://sugarandcloth.com/wp-content/uploads/2021/10/Rum-punch-8_compressed.jpg',
+    'sangria-jar':'https://candlemaking.com.au/cdn/shop/products/clementinemimosasangriaiStock-952763756_2000x.jpg?v=1753157557',
+    'jungle-juice-jar':'https://pub-fb500bfd1bbc4ec4b7e83c1534b8cfd3.r2.dev/2026/05/5-gallon-jungle-juice-recipe-party-ready-batch-for-a-crowd.jpg',
+    'sex-on-the-beach-jar':'https://dessertcrazes.com/images/large/exploring-punch-drink-dispensers-elegant-design.webp',
+    'purple-rain-jar':'https://s3.us-east-2.amazonaws.com/pfimg1/012/50/09/5009ffcb25eb01cc6a9eb8906ee344a0_1280m.jpg',
+    'mojito-jar':'https://images.mrcook.app/recipe-image/0196139e-9113-7dff-8878-efb12af5d75f?cacheKey=VHVlLCAwOCBBcHIgMjAyNSAwNDoxODowMyBHTVQ%3D',
+    'fruit-punch-jar':'https://dessertcrazes.com/images/large/exploring-punch-drink-dispensers-elegant-design.webp'
   };
   function drinkPhoto(r){
-    const key = r.id.toLowerCase();
-    const match = Object.keys(DRINK_PHOTOS).find(k=>k!=='default' && key.includes(k));
-    return DRINK_PHOTOS[match || 'default'];
+    return DRINK_PHOTOS[r.id] || DRINK_PHOTOS['gin-tonic'];
   }
 
   // ---------- storage (window.storage when available, else localStorage, never throws) ----------
