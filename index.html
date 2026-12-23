@@ -9,19 +9,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#17231D;
-    --bg:#101B17;
-    --bg-alt:#172720;
-    --bg2:#24382D;
-    --panel:#1B2C24;
-    --line:rgba(226,211,178,0.20);
-    --paper:#F7F3E9;
-    --paper-soft:#D9D2C1;
-    --copper:#C9A66B;
-    --copper-dark:#987545;
-    --citrus:#D6E3B5;
-    --rust:#B96A55;
-    --cream:#F5F0E4;
+    --ink:#24102B;
+    --bg:#170D22;
+    --bg-alt:#28102F;
+    --bg2:#47143D;
+    --panel:#28152F;
+    --line:rgba(255,255,255,0.16);
+    --paper:#FFF9F4;
+    --paper-soft:#F5DCEB;
+    --copper:#FF5B79;
+    --copper-dark:#D93667;
+    --citrus:#B9F3D2;
+    --rust:#F07845;
+    --cream:#FFF7F2;
     --font-display: 'Fraunces', Georgia, serif;
     --font-body: 'Work Sans', system-ui, -apple-system, sans-serif;
   }
@@ -373,6 +373,87 @@
     .shop-link{margin-left:19px;}
   }
   @media(prefers-reduced-motion:reduce){.ticket{transition:none;}.ticket:hover{transform:none;}}
+
+
+  /* COCKTAIL BAR ART DIRECTION — sunset neon, fruit colours and glossy menu cards */
+  body{
+    background:
+      radial-gradient(ellipse at 12% 8%,rgba(255,91,121,.28),transparent 27rem),
+      radial-gradient(ellipse at 92% 28%,rgba(255,157,75,.18),transparent 30rem),
+      linear-gradient(145deg,#170D22 0%,#28102F 48%,#47143D 100%);
+  }
+  .site-header{
+    background:linear-gradient(115deg,rgba(34,13,43,.97),rgba(73,19,59,.96));
+    border-bottom:1px solid rgba(255,150,160,.28);
+    box-shadow:0 16px 50px rgba(0,0,0,.25);
+  }
+  .brand-mark{
+    border:1px solid rgba(255,117,139,.65);
+    background:linear-gradient(145deg,rgba(255,91,121,.2),rgba(255,172,88,.12));
+    color:#FF9A83;box-shadow:0 0 28px rgba(255,91,121,.16);
+  }
+  .brand h1{
+    background:linear-gradient(90deg,#FFF7F2 0%,#FFB5A0 48%,#FF6C9B 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    letter-spacing:-1.2px;
+  }
+  .tagline{color:#EBCDDD;}
+  #searchInput{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,190,198,.25);
+    border-radius:14px;color:#fff7f2;backdrop-filter:blur(12px);
+  }
+  #searchInput::placeholder{color:#D5B7CB;}
+  .chip{background:rgba(255,255,255,.055);border-color:rgba(255,255,255,.18);color:#F8E9F0;}
+  .chip:hover{background:rgba(255,91,121,.14);border-color:#FF8A9E;}
+  .chip.active{background:linear-gradient(110deg,#FF6686,#FF9B70);border-color:transparent;color:#351329;box-shadow:0 5px 18px rgba(255,91,121,.22);}
+  .chip.toggle.active{background:linear-gradient(110deg,#A9F0CB,#E0F58F);color:#173326;}
+  .ticket{
+    border:1px solid rgba(255,255,255,.72);border-radius:18px;
+    box-shadow:0 12px 34px rgba(7,3,13,.2);overflow:hidden;
+  }
+  .ticket:nth-child(4n+1){background:linear-gradient(120deg,#FFF9F4,#FFF0E9);}
+  .ticket:nth-child(4n+2){background:linear-gradient(120deg,#FFF9F4,#FCEAF3);}
+  .ticket:nth-child(4n+3){background:linear-gradient(120deg,#FFF9F4,#F1F0FF);}
+  .ticket:nth-child(4n){background:linear-gradient(120deg,#FFF9F4,#FFF3D9);}
+  .ticket:hover{box-shadow:0 18px 42px rgba(5,2,10,.32);transform:translateY(-3px);}
+  .glass-icon{
+    color:#D93667;background:linear-gradient(145deg,#FFE0E6,#FFEBCF);
+    width:46px;height:46px;border-radius:15px;
+  }
+  .ticket-title h3{font-size:22px;color:#29142D;}
+  .tag{background:rgba(48,21,47,.09);color:#45263F;}
+  .tag.cat-gin{background:#D5F4E4;}
+  .tag.cat-vodka{background:#E6DEFF;}
+  .tag.cat-rum{background:#FFE0C2;}
+  .tag.cat-whiskey{background:#F8D4C8;}
+  .tag.cat-tequila{background:#F5EBAF;}
+  .tag.cat-other{background:#FFD5E4;}
+  .tag.cat-no-abv{background:#D9F2F5;}
+  .ready-badge.ready{background:#D7F4DF;color:#24543B;}
+  .ready-badge.missing{color:#B73C58;border-color:#E58A9B;}
+  .shop-link{color:#C52D62;border-color:#E46A8C;background:rgba(255,255,255,.55);}
+  .shop-link:hover{background:#D93667;color:white;}
+  .side-panel{
+    background:linear-gradient(160deg,rgba(61,26,64,.98),rgba(35,17,46,.98));
+    border:1px solid rgba(255,153,169,.3);border-radius:18px;
+    box-shadow:0 16px 38px rgba(0,0,0,.24);
+  }
+  .tab-btn.active{border-bottom-color:#FF7894;color:#fff;}
+  .panel-note{color:#EBD5E4;}
+  .pantry-list input{accent-color:#FF718F;}
+  .btn{
+    background:linear-gradient(105deg,#FF6686,#FF9B70);color:#351329;
+    border-radius:11px;box-shadow:0 7px 20px rgba(255,91,121,.18);
+  }
+  .btn:hover{background:linear-gradient(105deg,#FF829A,#FFB17F);}
+  .text-btn{color:#FFC0D0;}
+  .empty-state{background:rgba(255,255,255,.06);border-color:rgba(255,190,210,.3);}
+  .site-footer{color:rgba(255,235,243,.58);}
+  @media(max-width:520px){
+    .brand h1{font-size:35px;}
+    .ticket-title h3{font-size:19px;}
+    .glass-icon{width:39px;height:39px;}
+  }
 
 </style>
 </head>
